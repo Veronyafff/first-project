@@ -13,7 +13,7 @@ body {
   padding: 0 0 24px;
   font-family: 'Open Sans', sans-serif;
   font-size: 18px;
-  background-color: white;
+  background-color: rgb(190, 131, 131);
 }
 
 .card__image {
